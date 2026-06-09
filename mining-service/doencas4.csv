@@ -1,0 +1,21 @@
+Doenca;Urgencia;Notificacao;Mortalidade;Tempo_Para_Morte;Sintomas;Tratamento
+Febre_Aftosa;EMERGENCIA;SIM;ALTA;24-72h;Bolhas na boca lingua gengivas labios e cascos baba excessiva secrecao nasal letargia claudicao varios animais doentes;NOTIFICAR IMEDIATAMENTE 1800 675 888
+Doenca_Pele_Nodular;EMERGENCIA;SIM;MEDIA;7-14d;Nodulos firmes na pele ate 5cm cabeca pescoco membros ubere e genitalia inchaco membros febre secrecao ocular nasal aborto;NOTIFICAR IMEDIATAMENTE 1800 675 888
+Miiase;EMERGENCIA;SIM;ALTA;3-10d;Feridas grandes profundas com larvas que nao cicatrizam lambedura constante da ferida inquietacao febre letargia perda de apetite;NOTIFICAR IMEDIATAMENTE 1800 675 888
+Botulismo;ALTA;NAO;ALTA;24-72h;Paralisia flacida lingua protrusa mandibula flacida baba excessiva dificuldade de engolir morte;Antitoxina botulinica cuidados de suporte eutanasia casos graves
+Blackleg;ALTA;NAO;ALTA;24-48h;Morte subita convulsoes head pressing claudicacao inchaco escuro com gas;Antibioticos inicio da doenca raro sucesso eutanasia
+Enterotoxemia;ALTA;NAO;ALTA;24-48h;Morte subita convulsoes star gazing bloat diarreia decumbencia;Antibioticos inicio da doenca raro sucesso eutanasia
+Tetano;ALTA;NAO;ALTA;2-6h;Convulsoes rigidez muscular ranger de dentes agressao andar rigido decubito star gazing;Magnesio intravenoso ou subcutaneo solucao 4-em-1
+Intoxicacao_Nitrato;ALTA;NAO;ALTA;2-12h;Fraqueza tremores musculares dificuldade respiratoria gasping mucosas marrons colapso aborto 10-14d;Azul de metileno remover da fonte eutanasia se nao tratavel
+Intoxicacao_Chumbo;ALTA;NAO;ALTA;6-24h;Morte subita cegueira andar em circulos head pressing constipacao bloating;Medicacao especifica inicio eutanasia casos graves
+Estresse_Termico;ALTA;NAO;ALTA;1-6h;Ofegante babando agitacao colapso morte reducao atividade consumo racao;Agua fresca sombra ventilacao borrifar agua fria mover animais
+Febre_Carrapato;ALTA;NAO;ALTA;3-7d;Febre anorexia fraqueza urina vermelha anemia ictericia decubito morte;Tratamento veterinario especifico imidocarb suporte eutanasia
+Tetano;ALTA;NAO;ALTA;2-5d;Lockjaw baba paralisia rigida progressiva dificuldade andar decubito espasmos musculares;Tratamento veterinario urgente eutanasia casos graves
+Febre_Catarral;ALTA;NAO;ALTA;5-14d;Febre alta depressao profunda olhos nublados secrecao ocular nasal espessa baba ulceras nariz boca;Nenhum tratamento eutanasia humanitaria
+Toxemia_Prenhez;ALTA;NAO;ALTA;3-10d;Letargia perda rapida condicao respiracao rapida fezes duras secas halito doce decubito;Fluidos com glicose calcio magnesio cesariana emergencia propilenoglicol eutanasia
+Toxicidade_Pirrolizidina;ALTA;NAO;ALTA;30-90d;Perda apetite letargia perda peso esforco defecar andar cambaleante fotossensibilidade;Nenhum tratamento especifico eutanasia evitar acesso plantas toxicas
+Acidose;ALTA;NAO;ALTA;12-24h;Diarreia aquosa com graos inteiros desidratacao claudicacao parada rumen morte;Fluidos IV orais bicarbonato vitamina B1 anti-inflamatorios antibioticos eutanasia
+Timpanismo_Primario;ALTA;NAO;ALTA;2-6h;Distensao abdominal severa dificuldade respiratoria boca aberta lingua protrusa;Drenagem oral sonda drench anti-espumante puncao emergencia flanco
+Timpanismo_Secundario;ALTA;NAO;MEDIA;7-21d;Mucosas palidas olhos vulva lingua letargia extrema fraqueza aborto vacas prenhes;Antibioticos imidocarb transfusao sangue suporte eutanasia
+Coccidiose;MEDIA;NAO;BAIXA;7-14d;Diarreia com sangue muco black scours esforco defecar costas arqueadas desidratacao;Coccidiostatico toltrazuril amprolium fluidos orais isolamento
+Conjuntivite_Infecciosa;BAIXA;NAO;BAIXA;30-60d;Lacrimejamento face olho fechado sensivel luz olho fica vermelho azul cinza branco;Antibioticos cirurgia adesao palpebra paliativo ocular
